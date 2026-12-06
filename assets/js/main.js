@@ -39,11 +39,6 @@
         cloneEl.textContent =
           "git clone " + repoUrl + ".git\ncd opendata-toolkit\npip install -e \".[dev]\"";
       }
-
-      var statusEl = document.getElementById("repo-status-note");
-      if (statusEl) {
-        statusEl.textContent = "Connected to " + repoUrl;
-      }
     }
 
     var email = typeof config.contactEmail === "string" ? config.contactEmail.trim() : "";

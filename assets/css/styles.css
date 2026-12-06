@@ -746,6 +746,76 @@ pre code {
   color: var(--text-secondary);
 }
 
+/* Status & Architecture Table
+   ========================================================================== */
+
+.status-card {
+  margin-top: 32px;
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.status-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.status-card > p {
+  margin: 0 0 20px;
+  color: var(--text-secondary);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.spec-table th,
+.spec-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.spec-table th {
+  font-weight: 600;
+  color: var(--text-primary);
+  background-color: var(--bg-subtle);
+}
+
+.spec-table tr:last-child td {
+  border-bottom: none;
+}
+
+.status-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.status-pill-ready {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-pill-pending {
+  background-color: var(--bg-accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
 /* About Section
    ========================================================================== */
 

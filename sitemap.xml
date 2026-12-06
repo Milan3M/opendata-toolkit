@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace example host with your deployed GitHub Pages or Cloudflare Pages URL before submitting to search engines -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>./</loc>
+    <loc>https://milan3m.github.io/opendata-toolkit/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>

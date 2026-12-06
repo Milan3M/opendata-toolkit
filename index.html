@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OpenData Toolkit — Open-Source Python Data Extraction, Cleaning &amp; Validation</title>
-  <meta name="description" content="OpenData Toolkit is an open-source Python package and CLI for CSV and Excel data extraction, column cleaning, missing value handling, deduplication, email/URL validation, and quality reporting.">
-  <meta name="keywords" content="OpenData Toolkit, Python, data cleaning, CSV, Excel, deduplication, email validation, URL validation, data quality report, open source, MIT license, ppc64le">
+  <title>OpenData Toolkit — Open-Source Python Data Processing &amp; Validation</title>
+  <meta name="description" content="OpenData Toolkit (v0.1.0) is an open-source Python package and CLI for CSV and Excel data extraction, normalization, deduplication, email/URL validation, and quality reporting with pure-Python portability for Linux and IBM POWER (ppc64le).">
+  <meta name="keywords" content="OpenData Toolkit, Python, data cleaning, CSV, Excel, deduplication, email validation, URL validation, data quality report, open source, MIT license, ppc64le, IBM POWER">
   <meta name="theme-color" content="#2563EB">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="OpenData Toolkit — Open-Source Python Data Toolkit">
-  <meta property="og:description" content="Extract, clean, deduplicate, validate, and report on CSV and Excel datasets with Python 3.10+.">
+  <meta property="og:description" content="Pure-Python data extraction, cleaning, validation, and quality reporting for CSV and Excel pipelines.">
 
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -34,20 +34,20 @@
 
       <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a class="nav-link" href="#features">Features</a></li>
+          <li><a class="nav-link" href="#features">Capabilities</a></li>
           <li><a class="nav-link" href="#documentation">Documentation</a></li>
-          <li><a class="nav-link" href="#open-source">Open Source</a></li>
-          <li><a class="nav-link" href="#about">About</a></li>
-          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li><a class="nav-link" href="#open-source">Source &amp; License</a></li>
+          <li><a class="nav-link" href="#about">Architecture &amp; POWER</a></li>
+          <li><a class="nav-link" href="#contact">Issues &amp; Contact</a></li>
         </ul>
         <div class="nav-actions">
-          <a class="btn btn-secondary btn-sm" href="#github-repository" data-repo-link="repoUrl">
+          <a class="btn btn-secondary btn-sm" href="https://github.com/Milan3M/opendata-toolkit" data-repo-link="repoUrl" target="_blank" rel="noopener noreferrer">
             <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
             </svg>
-            Repository
+            GitHub
           </a>
-          <a class="btn btn-primary btn-sm" href="#documentation">Get Started</a>
+          <a class="btn btn-primary btn-sm" href="#documentation">Install &amp; Docs</a>
         </div>
       </nav>
 
@@ -66,13 +66,13 @@
         <div class="hero-content">
           <div class="eyebrow">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            Open-Source Python Package &middot; MIT License
+            v0.1.0 &middot; MIT License &middot; Pure-Python Data Toolkit
           </div>
           <h1 id="hero-title" class="hero-title">
-            Clean, validate, and organize data with <span class="text-accent">OpenData Toolkit</span>
+            Reliable CSV &amp; Excel data pipelines with <span class="text-accent">OpenData Toolkit</span>
           </h1>
           <p class="hero-description">
-            OpenData Toolkit is an open-source Python project (<code>opendata-toolkit</code>) built to extract CSV and Excel data, standardize messy headers and formatting, handle missing values, remove duplicates, validate emails and URLs, and generate data quality reports.
+            <strong>OpenData Toolkit</strong> is an actively developed open-source Python package and CLI (<code>opendata-toolkit</code>) built to extract CSV and Excel datasets, normalize schemas, handle missing values, remove duplicates, validate records, and generate structured data quality reports without heavy native C/Fortran dependencies.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="#documentation">
@@ -81,33 +81,33 @@
                 <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
               </svg>
             </a>
-            <a class="btn btn-secondary btn-lg" href="#github-repository" data-repo-link="repoUrl">
+            <a class="btn btn-secondary btn-lg" href="https://github.com/Milan3M/opendata-toolkit" data-repo-link="repoUrl" target="_blank" rel="noopener noreferrer">
               <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
               </svg>
-              GitHub Repository
+              Source Repository
             </a>
           </div>
-          <ul class="hero-highlights" aria-label="Core capabilities">
-            <li>Python 3.10+ &amp; pure-Python deps</li>
-            <li>Working CLI &amp; Python API</li>
-            <li><code>pytest</code> verified test suite</li>
+          <ul class="hero-highlights" aria-label="Core project specifications">
+            <li>Python 3.10+ (pure-Python runtime)</li>
+            <li>23 automated <code>pytest</code> checks</li>
+            <li>Designed for Linux &amp; <code>ppc64le</code> portability</li>
           </ul>
         </div>
 
         <div class="hero-code-wrapper">
-          <div class="code-window" role="region" aria-label="Working Python pipeline example">
+          <div class="code-window" role="region" aria-label="OpenData Toolkit Python pipeline">
             <div class="code-window-header">
               <div class="window-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <span class="code-filename">examples/clean_csv_pipeline.py</span>
+              <span class="code-filename">pipeline_job.py</span>
               <button class="copy-btn" type="button" data-copy-target="hero-code">Copy</button>
             </div>
             <pre class="code-block"><code id="hero-code">from opendata_toolkit import Pipeline
 
 pipeline = (
-    Pipeline.from_csv("sample_data/contacts_raw.csv")
+    Pipeline.from_csv("incoming/records_raw.csv")
     .clean_columns(case="snake")
     .clean_formatting(
         date_columns=["joined_date"],
@@ -122,12 +122,12 @@ pipeline = (
         required_columns=["record_id", "full_name", "email_address"],
         email_columns=["email_address"],
         url_columns=["website_url"],
-        quarantine_path="examples/output/contacts_quarantine.csv",
+        quarantine_path="audit/quarantined_records.csv",
     )
 )
 
-pipeline.export_csv("examples/output/contacts_clean.csv")
-print(pipeline.quality_report().format_text())</code></pre>
+pipeline.export_csv("clean/records_clean.csv")
+pipeline.quality_report().to_markdown("audit/quality_report.md")</code></pre>
           </div>
         </div>
       </div>
@@ -148,21 +148,21 @@ print(pipeline.quality_report().format_text())</code></pre>
             <p>Detect invalid emails, bad URLs, type/range violations, duplicates, and quarantine rows.</p>
           </div>
           <div class="pillar-item">
-            <span class="pillar-label">04 / Report</span>
+            <span class="pillar-label">04 / Audit</span>
             <p>Export cleaned CSV/Excel files and generate JSON, Markdown, or text quality reports.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. Features -->
+    <!-- 2. Core Features -->
     <section class="section section-alt" id="features" aria-labelledby="features-title">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">Implemented Capabilities</span>
-          <h2 id="features-title" class="section-title">Working modules for CSV &amp; Excel data quality</h2>
+          <span class="section-tag">Core Modules</span>
+          <h2 id="features-title" class="section-title">Implemented Python capabilities &amp; CLI</h2>
           <p class="section-subtitle">
-            Every capability listed here is backed by working code in <code>opendata_toolkit/</code> and verified by automated tests in <code>tests/</code>.
+            Every capability is implemented in <code>opendata_toolkit/</code>, tested in <code>tests/</code>, and documented with explicit error handling.
           </p>
         </div>
 
@@ -175,7 +175,7 @@ print(pipeline.quality_report().format_text())</code></pre>
             </div>
             <h3 class="card-title">CSV &amp; Excel Extraction</h3>
             <p class="card-text">
-              <code>read_csv()</code> and <code>read_excel()</code> extract records with UTF-8/CP1252 encoding fallback, delimiter detection, worksheet selection, and descriptive <code>DataReadError</code> handling.
+              <code>read_csv()</code> and <code>read_excel()</code> extract tabular data with <code>utf-8-sig</code>/<code>cp1252</code>/<code>latin-1</code> fallback, delimiter detection, worksheet selection, and descriptive <code>DataReadError</code> reporting.
             </p>
           </article>
 
@@ -185,9 +185,9 @@ print(pipeline.quality_report().format_text())</code></pre>
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/>
               </svg>
             </div>
-            <h3 class="card-title">Column, Formatting &amp; Missing Values</h3>
+            <h3 class="card-title">Normalization &amp; Missing Values</h3>
             <p class="card-text">
-              <code>normalize_columns()</code>, <code>clean_formatting()</code>, and <code>handle_missing_values()</code> standardize <code>snake_case</code> headers, whitespace, dates, numbers, and <code>NA</code>/<code>null</code> markers.
+              <code>normalize_columns()</code>, <code>clean_formatting()</code>, and <code>handle_missing_values()</code> standardize <code>snake_case</code> headers, whitespace, mixed date formats, numeric parsing, and <code>NA</code>/<code>null</code> markers.
             </p>
           </article>
 
@@ -199,7 +199,7 @@ print(pipeline.quality_report().format_text())</code></pre>
             </div>
             <h3 class="card-title">Duplicate Detection &amp; Removal</h3>
             <p class="card-text">
-              <code>find_duplicates()</code> and <code>remove_duplicates()</code> detect full-row or column-subset duplicates with configurable <code>keep</code> modes (<code>first</code>, <code>last</code>, <code>none</code>) and case-insensitive matching.
+              <code>find_duplicates()</code> and <code>remove_duplicates()</code> isolate or drop full-row and key-subset duplicates with <code>first</code>, <code>last</code>, or <code>none</code> keep policies.
             </p>
           </article>
 
@@ -211,7 +211,7 @@ print(pipeline.quality_report().format_text())</code></pre>
             </div>
             <h3 class="card-title">Email, URL &amp; Record Validation</h3>
             <p class="card-text">
-              <code>is_valid_email()</code>, <code>is_valid_url()</code>, and <code>validate_records()</code> flag malformed addresses, invalid URLs, missing required fields, type/range mismatches, and structural inconsistencies.
+              <code>is_valid_email()</code>, <code>is_valid_url()</code>, and <code>validate_records()</code> enforce required fields, types, regex patterns, numeric bounds, and structural consistency, routing failures to quarantine exports.
             </p>
           </article>
 
@@ -221,9 +221,9 @@ print(pipeline.quality_report().format_text())</code></pre>
                 <polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>
               </svg>
             </div>
-            <h3 class="card-title">CSV/Excel Export &amp; Quality Reports</h3>
+            <h3 class="card-title">Export &amp; Data Quality Reports</h3>
             <p class="card-text">
-              <code>export_csv()</code>, <code>export_excel()</code>, and <code>generate_quality_report()</code> export cleaned data and produce completeness, uniqueness, mixed-type, and error summaries in JSON, Markdown, or text.
+              <code>export_csv()</code>, <code>export_excel()</code>, and <code>generate_quality_report()</code> produce formatted spreadsheets and completeness, uniqueness, mixed-type, and error reports in JSON, Markdown, or text.
             </p>
           </article>
 
@@ -233,9 +233,9 @@ print(pipeline.quality_report().format_text())</code></pre>
                 <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
               </svg>
             </div>
-            <h3 class="card-title">CLI, Testing &amp; POWER Portability</h3>
+            <h3 class="card-title">CLI, CI Testing &amp; Diagnostics</h3>
             <p class="card-text">
-              Run workflows with <code>opendata-toolkit</code> CLI, test with <code>pytest</code>, and inspect system architecture via <code>opendata-toolkit sysinfo</code> using pure-Python dependencies portable to <code>ppc64le</code>.
+              Includes the <code>opendata-toolkit</code> CLI (<code>clean</code>, <code>validate</code>, <code>report</code>, <code>sysinfo</code>), GitHub Actions CI for Python 3.10–3.13, and runtime architecture diagnostics for cross-platform checks.
             </p>
           </article>
         </div>
@@ -247,9 +247,9 @@ print(pipeline.quality_report().format_text())</code></pre>
       <div class="container">
         <div class="section-header">
           <span class="section-tag">Documentation</span>
-          <h2 id="docs-title" class="section-title">Installation, Examples &amp; Architecture Guides</h2>
+          <h2 id="docs-title" class="section-title">Installation, Setup &amp; Usage Reference</h2>
           <p class="section-subtitle">
-            All commands and code snippets below run directly against this repository. Full Markdown guides live in <code>docs/</code>.
+            Install directly from GitHub or a local clone. Detailed Markdown guides are maintained in <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/tree/main/docs" target="_blank" rel="noopener noreferrer">docs/ on GitHub</a>.
           </p>
         </div>
 
@@ -260,10 +260,10 @@ print(pipeline.quality_report().format_text())</code></pre>
                 1. Installation
               </button>
               <button class="doc-tab" type="button" role="tab" id="tab-setup" aria-selected="false" aria-controls="panel-setup" data-doc-tab="setup">
-                2. Python &amp; Linux Setup
+                2. Linux &amp; POWER Setup
               </button>
-              <button class="doc-tab" type="button" role="tab" id="tab-examples" aria-selected="false" aria-controls="panel-examples" data-doc-tab="examples">
-                3. Working Examples
+              <button class="doc-tab" type="button" role="tab" id="tab-api" aria-selected="false" aria-controls="panel-api" data-doc-tab="api">
+                3. Python API Usage
               </button>
               <button class="doc-tab" type="button" role="tab" id="tab-reports" aria-selected="false" aria-controls="panel-reports" data-doc-tab="reports">
                 4. CLI &amp; Quality Reports
@@ -279,24 +279,24 @@ print(pipeline.quality_report().format_text())</code></pre>
             <div class="doc-panel is-active" id="panel-installation" role="tabpanel" aria-labelledby="tab-installation" data-doc-panel="installation">
               <h3>Installation Instructions</h3>
               <p>
-                OpenData Toolkit requires <strong>Python 3.10</strong> or newer and uses pure-Python dependencies (<code>openpyxl</code> for <code>.xlsx</code> files and <code>pytest</code> for development tests).
+                Requires <strong>Python 3.10</strong> or newer. Runtime dependencies are pure Python (<code>openpyxl</code> for <code>.xlsx</code> support), requiring no C/Fortran compilation toolchains.
               </p>
 
-              <h4>Install locally from the repository root</h4>
+              <h4>Install directly from GitHub</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="cmd-pip-install">Copy</button>
-                <pre class="code-block"><code id="cmd-pip-install">pip install -e ".[dev]"</code></pre>
+                <pre class="code-block"><code id="cmd-pip-install">pip install git+https://github.com/Milan3M/opendata-toolkit.git</code></pre>
               </div>
 
-              <h4>Standard non-editable installation or requirements file</h4>
+              <h4>Clone repository for development &amp; testing</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="cmd-git-install">Copy</button>
-                <pre class="code-block"><code id="cmd-git-install">pip install .
-# Or install dependencies directly:
-pip install -r requirements.txt</code></pre>
+                <pre class="code-block"><code id="cmd-git-install">git clone https://github.com/Milan3M/opendata-toolkit.git
+cd opendata-toolkit
+pip install -e ".[dev]"</code></pre>
               </div>
 
-              <h4>Verify installation &amp; run tests</h4>
+              <h4>Verify installation &amp; run test suite</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="cmd-verify-install">Copy</button>
                 <pre class="code-block"><code id="cmd-verify-install">opendata-toolkit sysinfo
@@ -304,43 +304,42 @@ pytest</code></pre>
               </div>
             </div>
 
-            <!-- Panel 2: Python & Linux Setup -->
+            <!-- Panel 2: Linux & POWER Setup -->
             <div class="doc-panel" id="panel-setup" role="tabpanel" aria-labelledby="tab-setup" data-doc-panel="setup" hidden>
-              <h3>Python, Linux &amp; IBM POWER Setup</h3>
+              <h3>Linux &amp; IBM POWER (<code>ppc64le</code>) Environment Setup</h3>
               <p>
-                Create an isolated virtual environment before installing dependencies. See <a class="text-link" href="docs/linux-installation.md">docs/linux-installation.md</a> and <a class="text-link" href="docs/power-compatibility.md">docs/power-compatibility.md</a> for complete details.
+                Full installation and portability notes are documented in <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/docs/linux-installation.md" target="_blank" rel="noopener noreferrer">linux-installation.md</a> and <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/docs/power-compatibility.md" target="_blank" rel="noopener noreferrer">power-compatibility.md</a>.
               </p>
 
-              <h4>1. Create and activate a virtual environment</h4>
+              <h4>1. Create an isolated Python virtual environment</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="cmd-venv">Copy</button>
                 <pre class="code-block"><code id="cmd-venv">python3 -m venv .venv
-
-# Linux / macOS
 source .venv/bin/activate
-
-# Windows (PowerShell)
-.venv\Scripts\Activate.ps1</code></pre>
+python -m pip install --upgrade pip
+pip install -e ".[dev]"</code></pre>
               </div>
 
-              <h4>2. Check architecture &amp; cross-platform diagnostics</h4>
+              <h4>2. Run architecture &amp; locale diagnostics</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="cmd-sysinfo">Copy</button>
-                <pre class="code-block"><code id="cmd-sysinfo">python -m opendata_toolkit sysinfo</code></pre>
+                <pre class="code-block"><code id="cmd-sysinfo">uname -m
+opendata-toolkit sysinfo
+pytest</code></pre>
               </div>
               <p>
-                This prints your Python version, OS, <code>platform.machine()</code> (such as <code>x86_64</code>, <code>arm64</code>, or <code>ppc64le</code>), <code>sys.byteorder</code>, and a locale-independent UTF-8 CSV round-trip check. <em>Note: POWER / POWER10 hardware compatibility is designed via pure-Python dependencies and has not yet been tested on physical POWER hardware.</em>
+                <code>sysinfo</code> inspects Python version, OS, <code>platform.machine()</code> (e.g., <code>x86_64</code>, <code>arm64</code>, <code>ppc64le</code>), <code>sys.byteorder</code>, preferred locale encoding, <code>openpyxl</code> availability, and a UTF-8 CSV round-trip check.
               </p>
             </div>
 
-            <!-- Panel 3: Working Examples -->
-            <div class="doc-panel" id="panel-examples" role="tabpanel" aria-labelledby="tab-examples" data-doc-panel="examples" hidden>
-              <h3>Working Python Examples</h3>
+            <!-- Panel 3: Python API Usage -->
+            <div class="doc-panel" id="panel-api" role="tabpanel" aria-labelledby="tab-api" data-doc-panel="api" hidden>
+              <h3>Python API Usage</h3>
               <p>
-                Runnable scripts using real input files are included in <code>examples/</code> and <code>sample_data/</code>.
+                Use either standalone functional helpers or the fluent <code>Pipeline</code> class for multi-step CSV and Excel processing.
               </p>
 
-              <h4>Example 1: Functional cleaning &amp; validation</h4>
+              <h4>Functional API for CSV cleaning &amp; validation</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="code-ex-csv">Copy</button>
                 <pre class="code-block"><code id="code-ex-csv">from opendata_toolkit import (
@@ -364,10 +363,10 @@ result = validate_records(
     url_columns=["website_url"],
 )
 
-export_csv(result.valid_rows, "examples/output/valid_contacts.csv", columns=ds.columns)</code></pre>
+export_csv(result.valid_rows, "clean/valid_contacts.csv", columns=ds.columns)</code></pre>
               </div>
 
-              <h4>Example 2: Excel pipeline (<code>examples/clean_excel_workflow.py</code>)</h4>
+              <h4>Excel worksheet pipeline</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="code-ex-excel">Copy</button>
                 <pre class="code-block"><code id="code-ex-excel">from opendata_toolkit import Pipeline
@@ -384,37 +383,37 @@ pipeline = (
         range_rules={"quantity": (0, None)},
     )
 )
-pipeline.export_excel("examples/output/inventory_clean.xlsx")</code></pre>
+pipeline.export_excel("clean/inventory_clean.xlsx")</code></pre>
               </div>
             </div>
 
             <!-- Panel 4: CLI & Quality Reports -->
             <div class="doc-panel" id="panel-reports" role="tabpanel" aria-labelledby="tab-reports" data-doc-panel="reports" hidden>
-              <h3>CLI Usage &amp; Quality Reports</h3>
+              <h3>CLI Workflows &amp; Quality Reports</h3>
               <p>
-                Run extraction, cleaning, validation, and data quality profiling directly from the terminal with <code>opendata-toolkit</code> (or <code>python -m opendata_toolkit</code>).
+                Run end-to-end cleaning, strict schema validation, and completeness profiling directly from the shell via <code>opendata-toolkit</code> or <code>python -m opendata_toolkit</code>.
               </p>
 
-              <h4>Clean &amp; generate a Markdown quality report</h4>
+              <h4>Clean, deduplicate, quarantine invalid rows &amp; emit Markdown report</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="code-cli-clean">Copy</button>
                 <pre class="code-block"><code id="code-cli-clean">opendata-toolkit clean sample_data/contacts_raw.csv \
-  -o examples/output/contacts_clean.csv \
+  -o clean/contacts_clean.csv \
   --normalize-columns \
   --dedup email_address \
   --date-cols joined_date \
   --required record_id,full_name,email_address \
   --email-cols email_address \
   --url-cols website_url \
-  --quarantine examples/output/contacts_quarantine.csv \
-  --report examples/output/contacts_report.md</code></pre>
+  --quarantine audit/contacts_quarantine.csv \
+  --report audit/contacts_report.md</code></pre>
               </div>
 
-              <h4>Validate records or profile a workbook</h4>
+              <h4>Validate strictly in CI or generate a JSON quality profile</h4>
               <div class="code-block-wrap">
                 <button class="copy-btn" type="button" data-copy-target="code-cli-report">Copy</button>
-                <pre class="code-block"><code id="code-cli-report">opendata-toolkit validate sample_data/contacts_raw.csv --email-cols "Email Address" --strict
-opendata-toolkit report sample_data/inventory_raw.xlsx --sheet Stock --format json</code></pre>
+                <pre class="code-block"><code id="code-cli-report">opendata-toolkit validate incoming/contacts.csv --email-cols "Email Address" --strict
+opendata-toolkit report incoming/inventory.xlsx --sheet Stock --format json -o report.json</code></pre>
               </div>
             </div>
 
@@ -423,27 +422,27 @@ opendata-toolkit report sample_data/inventory_raw.xlsx --sheet Stock --format js
               <h3>Troubleshooting Guide</h3>
               <div class="faq-list">
                 <div class="faq-item">
-                  <h4><code>DataReadError</code> when reading CSV encodings</h4>
+                  <h4><code>DataReadError</code> on legacy CSV encodings</h4>
                   <p>
-                    <code>read_csv()</code> automatically tries <code>utf-8-sig</code>, <code>utf-8</code>, <code>cp1252</code>, and <code>latin-1</code>. If your file uses a different encoding, pass <code>encoding="..."</code> explicitly.
+                    <code>read_csv()</code> automatically tries <code>utf-8-sig</code>, <code>utf-8</code>, <code>cp1252</code>, and <code>latin-1</code>. Pass <code>encoding="..."</code> explicitly if your source file uses another encoding.
                   </p>
                 </div>
                 <div class="faq-item">
                   <h4><code>DataReadError</code> for Excel sheet names</h4>
                   <p>
-                    If a sheet name does not exist, <code>read_excel()</code> raises <code>DataReadError</code> listing the workbook's available sheet names so you can pick the exact name.
+                    When a requested sheet is missing, <code>read_excel()</code> raises <code>DataReadError</code> and prints the exact list of available worksheet names.
                   </p>
                 </div>
                 <div class="faq-item">
                   <h4><code>opendata-toolkit</code> command not found</h4>
                   <p>
-                    Make sure your virtual environment is activated and run <code>pip install -e ".[dev]"</code>, or invoke the CLI via <code>python -m opendata_toolkit</code>.
+                    Ensure your virtual environment is activated after running <code>pip install -e ".[dev]"</code>, or invoke the CLI via <code>python -m opendata_toolkit</code>.
                   </p>
                 </div>
                 <div class="faq-item">
-                  <h4>Inspecting architecture or locale issues on Linux / <code>ppc64le</code></h4>
+                  <h4>Locale or encoding issues in minimal Linux containers</h4>
                   <p>
-                    Run <code>opendata-toolkit sysinfo</code> to check machine architecture, byte order, preferred encoding, and <code>openpyxl</code> installation status. See <a class="text-link" href="docs/power-compatibility.md">docs/power-compatibility.md</a>.
+                    Minimal Linux images with <code>LANG=C</code> default to ASCII locale encoding. OpenData Toolkit uses explicit UTF-8 I/O, and <code>opendata-toolkit sysinfo</code> reports both system and preferred encodings for verification.
                   </p>
                 </div>
               </div>
@@ -453,14 +452,14 @@ opendata-toolkit report sample_data/inventory_raw.xlsx --sheet Stock --format js
       </div>
     </section>
 
-    <!-- 4. Open Source & GitHub Repository -->
+    <!-- 4. Open Source & Source Repository -->
     <section class="section section-alt" id="open-source" aria-labelledby="oss-title">
       <div class="container">
         <div class="section-header" id="github-repository">
-          <span class="section-tag">Open Source &amp; Repository</span>
-          <h2 id="oss-title" class="section-title">MIT Licensed &amp; Ready for Community Contributions</h2>
+          <span class="section-tag">Open Source &amp; Governance</span>
+          <h2 id="oss-title" class="section-title">MIT Licensed Public Repository</h2>
           <p class="section-subtitle">
-            All source code, tests, sample datasets, issue templates, and documentation live openly in this repository under the MIT License.
+            Source code, automated tests, CI workflows, issue templates, and developer documentation are hosted publicly at <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit" target="_blank" rel="noopener noreferrer">github.com/Milan3M/opendata-toolkit</a>.
           </p>
         </div>
 
@@ -468,73 +467,74 @@ opendata-toolkit report sample_data/inventory_raw.xlsx --sheet Stock --format js
           <article class="card reveal">
             <h3 class="card-title">MIT License</h3>
             <p class="card-text">
-              Both the <code>opendata_toolkit</code> Python package and this project website are released under the permissive <strong>MIT License</strong>.
+              Both the <code>opendata_toolkit</code> Python package and project documentation/website are released under the permissive <strong>MIT License</strong>.
             </p>
             <div class="card-links">
-              <a class="text-link" href="LICENSE">View LICENSE</a>
-              <a class="text-link" href="pyproject.toml">View pyproject.toml</a>
+              <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/LICENSE" data-repo-link="licenseUrl" target="_blank" rel="noopener noreferrer">View LICENSE on GitHub &rarr;</a>
+              <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/pyproject.toml" target="_blank" rel="noopener noreferrer">View pyproject.toml &rarr;</a>
             </div>
           </article>
 
           <article class="card reveal">
-            <h3 class="card-title">Issue Templates &amp; Bug Reporting</h3>
+            <h3 class="card-title">Issue Tracking &amp; POWER Reports</h3>
             <p class="card-text">
-              Standardized templates are included in <code>.github/ISSUE_TEMPLATE/</code> for bug reports, feature requests, and IBM POWER (<code>ppc64le</code>) test results.
+              Structured GitHub issue templates support bug reports, feature proposals, and IBM POWER (<code>ppc64le</code>) environment verification submissions.
             </p>
             <div class="card-links">
-              <a class="text-link" href=".github/ISSUE_TEMPLATE/bug_report.md" data-repo-link="newIssueUrl">Bug Report Template</a>
-              <a class="text-link" href=".github/ISSUE_TEMPLATE/power_compatibility.md">POWER Test Template</a>
+              <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/issues/new/choose" data-repo-link="newIssueUrl" target="_blank" rel="noopener noreferrer">Open GitHub Issue Chooser &rarr;</a>
+              <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/issues" data-repo-link="issuesUrl" target="_blank" rel="noopener noreferrer">Browse Issues &rarr;</a>
             </div>
           </article>
 
           <article class="card reveal">
             <h3 class="card-title">Contribution Guidelines</h3>
             <p class="card-text">
-              Follow the setup, PEP 8 style, type-hinting, and <code>pytest</code> coverage standards outlined in <code>CONTRIBUTING.md</code>.
+              Pull requests must include unit tests in <code>tests/</code>, clear docstrings/type hints, and avoid unverified compatibility claims or synthetic test metrics.
             </p>
             <div class="card-links">
-              <a class="text-link" href="CONTRIBUTING.md" data-repo-link="contributingUrl">Read CONTRIBUTING.md</a>
-              <a class="text-link" href="docs/testing.md">Testing Guide</a>
+              <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/CONTRIBUTING.md" data-repo-link="contributingUrl" target="_blank" rel="noopener noreferrer">Read CONTRIBUTING.md &rarr;</a>
+              <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/docs/testing.md" target="_blank" rel="noopener noreferrer">Testing Guide &rarr;</a>
             </div>
           </article>
 
           <article class="card reveal">
-            <h3 class="card-title">Developer Test &amp; Check Workflow</h3>
+            <h3 class="card-title">Local Verification Workflow</h3>
             <p class="card-text">
-              Run the full test suite and examples before submitting pull requests:
+              Contributors verify package installation, tests, and CLI diagnostics locally before opening pull requests:
             </p>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-contrib">Copy</button>
-              <pre class="code-block"><code id="code-contrib">pip install -e ".[dev]"
+              <pre class="code-block"><code id="code-contrib">git clone https://github.com/Milan3M/opendata-toolkit.git
+cd opendata-toolkit
+pip install -e ".[dev]"
 pytest
-python examples/clean_csv_pipeline.py
-python examples/clean_excel_workflow.py</code></pre>
+opendata-toolkit sysinfo</code></pre>
             </div>
           </article>
         </div>
 
         <div class="oss-banner reveal">
           <div>
-            <h3>Connect to Your Public GitHub Repository</h3>
+            <h3>Inspect Source Code &amp; CI Workflows</h3>
             <p id="repo-status-note">
-              Set <code>repoUrl</code> in <code>assets/js/config.js</code> once published to link repository buttons, GitHub Issues, and Discussions directly.
+              Browse the Python package, <code>pytest</code> suite, and GitHub Actions workflow directly on GitHub.
             </p>
           </div>
-          <a class="btn btn-primary" href="README.md" data-repo-link="repoUrl">
-            View Repository README
+          <a class="btn btn-primary" href="https://github.com/Milan3M/opendata-toolkit" data-repo-link="repoUrl" target="_blank" rel="noopener noreferrer">
+            Open GitHub Repository
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 5. About the Project -->
+    <!-- 5. About & POWER Architecture Compatibility -->
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">About the Project</span>
-          <h2 id="about-title" class="section-title">Mission, Goals &amp; Architecture Roadmap</h2>
+          <span class="section-tag">Project Scope &amp; Architecture</span>
+          <h2 id="about-title" class="section-title">Mission, Verification Status &amp; IBM POWER Roadmap</h2>
           <p class="section-subtitle">
-            Built to provide a clean, testable Python foundation for data extraction and quality verification across platforms.
+            Built for transparent, reproducible data preparation in Python—with an explicit goal of validating pure-Python data tooling on Linux <code>ppc64le</code> (IBM POWER) systems.
           </p>
         </div>
 
@@ -542,20 +542,20 @@ python examples/clean_excel_workflow.py</code></pre>
           <div class="about-column reveal">
             <h3>Project Mission</h3>
             <p>
-              Real-world CSV and Excel datasets regularly arrive with inconsistent headers, mixed date formats, duplicate records, missing markers, and malformed emails or URLs. <strong>OpenData Toolkit</strong> replaces fragile ad-hoc scripts with modular, well-tested Python utilities and transparent quarantine reporting.
+              Data processing workflows in research and operations frequently depend on ad-hoc scripts that break silently on encoding mismatches, ragged CSVs, or unvalidated emails and URLs. <strong>OpenData Toolkit</strong> provides a clean, modular Python library and CLI with explicit exceptions, row-level quarantine exports, and deterministic quality reports.
             </p>
 
-            <h3>Development Goals</h3>
+            <h3>Engineering Goals</h3>
             <ul class="clean-list">
-              <li><strong>Pure-Python portability:</strong> Keep core runtime dependencies free of C/Fortran build toolchains so installation stays simple on <code>x86_64</code>, <code>arm64</code>, and <code>ppc64le</code>.</li>
-              <li><strong>Explicit error reporting:</strong> Raise descriptive errors and quarantine invalid rows instead of silently dropping records.</li>
-              <li><strong>Automated testing first:</strong> Maintain comprehensive <code>pytest</code> coverage across readers, cleaners, validators, quality reports, and CLI commands.</li>
-              <li><strong>Honest documentation:</strong> Document only implemented behavior and verified test environments.</li>
+              <li><strong>Zero native build dependencies:</strong> Rely strictly on the Python standard library and pure-Python <code>openpyxl</code> (<code>py3-none-any</code>) so deployment does not require C/C++/Fortran compilers.</li>
+              <li><strong>Cross-platform portability:</strong> Avoid OS-specific paths and locale-dependent encoding defaults across Windows, Linux <code>x86_64</code>, <code>arm64</code>, and IBM POWER <code>ppc64le</code>.</li>
+              <li><strong>Auditable outputs:</strong> Route invalid records to structured quarantine files with row numbers and error reasons rather than dropping data silently.</li>
+              <li><strong>Transparent verification:</strong> Only report environments and hardware architectures that have actually been tested.</li>
             </ul>
           </div>
 
           <div class="about-column reveal">
-            <h3>Supported Technologies &amp; Docs</h3>
+            <h3>Technology Stack</h3>
             <div class="tech-tags" aria-label="Supported technologies">
               <span class="tech-tag">Python 3.10+</span>
               <span class="tech-tag">CSV / TSV</span>
@@ -565,24 +565,60 @@ python examples/clean_excel_workflow.py</code></pre>
               <span class="tech-tag">GitHub Actions CI</span>
             </div>
             <p>
-              Explore <a class="text-link" href="docs/architecture.md">docs/architecture.md</a> and <a class="text-link" href="docs/power-compatibility.md">docs/power-compatibility.md</a> for module details and <code>ppc64le</code> portability guidance.
+              Review <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">docs/architecture.md</a> and <a class="text-link" href="https://github.com/Milan3M/opendata-toolkit/blob/main/docs/power-compatibility.md" target="_blank" rel="noopener noreferrer">docs/power-compatibility.md</a> for module details and <code>ppc64le</code> diagnostic procedures.
             </p>
 
-            <h3 class="roadmap-heading">Project Roadmap</h3>
+            <h3 class="roadmap-heading">Development Roadmap</h3>
             <ol class="roadmap-list">
               <li>
-                <span class="roadmap-stage">Phase 1 &mdash; Core Toolkit (Implemented)</span>
-                <p>CSV/Excel extraction, column and format normalization, missing value strategies, deduplication, email/URL/schema validation, quality reporting, and CLI.</p>
+                <span class="roadmap-stage">Phase 1 &mdash; Core Package &amp; CLI (Complete)</span>
+                <p>CSV/Excel extraction, header normalization, missing value strategies, formatting standardization, deduplication, email/URL/schema validation, quality reporting, and 23 <code>pytest</code> cases.</p>
               </li>
               <li>
-                <span class="roadmap-stage">Phase 2 &mdash; Cross-Platform Testing</span>
-                <p>Community verification on Linux distributions including IBM POWER (<code>ppc64le</code>) hardware, expanding edge-case test fixtures.</p>
+                <span class="roadmap-stage">Phase 2 &mdash; Linux &amp; IBM POWER (<code>ppc64le</code>) Testing (Active Target)</span>
+                <p>Execute full installation, locale/encoding checks, and <code>pytest</code> suite on Linux <code>ppc64le</code> hardware and document verified results.</p>
               </li>
               <li>
-                <span class="roadmap-stage">Phase 3 &mdash; Configuration Profiles</span>
-                <p>Optional reusable TOML rule profiles for scheduled batch directory processing.</p>
+                <span class="roadmap-stage">Phase 3 &mdash; Batch Profiles &amp; Extended Validators</span>
+                <p>Add reusable TOML rule profiles for automated directory pipelines while preserving a pure-Python core.</p>
               </li>
             </ol>
+          </div>
+        </div>
+
+        <!-- Honest Platform Verification Table -->
+        <div class="status-card reveal">
+          <h3>Platform &amp; Hardware Verification Matrix</h3>
+          <p>
+            Current test status across environments. IBM POWER (<code>ppc64le</code>) compatibility is designed at the dependency and encoding level and awaits verification on physical POWER hardware.
+          </p>
+          <div class="table-wrap">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th>Environment / Target</th>
+                  <th>Scope</th>
+                  <th>Current Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Windows 11 (<code>AMD64</code>, Python 3.14.6)</td>
+                  <td>Editable install, CLI, sample CSV/Excel workflows, 23 <code>pytest</code> tests</td>
+                  <td><span class="status-pill status-pill-ready">Verified (23/23 passing)</span></td>
+                </tr>
+                <tr>
+                  <td>Ubuntu Linux CI (<code>x86_64</code>, Python 3.10–3.13)</td>
+                  <td>Configured in <code>.github/workflows/ci.yml</code> (<code>pytest</code> &amp; <code>sysinfo</code>)</td>
+                  <td><span class="status-pill status-pill-ready">CI Workflow Active</span></td>
+                </tr>
+                <tr>
+                  <td>Linux on IBM POWER / POWER10 (<code>ppc64le</code>)</td>
+                  <td>Pure-Python deps (<code>openpyxl</code>) &amp; explicit UTF-8 I/O; pending hardware run</td>
+                  <td><span class="status-pill status-pill-pending">Pending Hardware Access</span></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -592,10 +628,10 @@ python examples/clean_excel_workflow.py</code></pre>
     <section class="section section-alt" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">Contact &amp; Support</span>
-          <h2 id="contact-title" class="section-title">Report issues or collaborate on the project</h2>
+          <span class="section-tag">Contact &amp; Collaboration</span>
+          <h2 id="contact-title" class="section-title">Project channels &amp; issue reporting</h2>
           <p class="section-subtitle">
-            All project support, bug tracking, and architecture test reports are managed openly through repository documentation and GitHub issue templates.
+            Bug reports, feature proposals, and cross-platform compatibility test logs are tracked publicly on GitHub.
           </p>
         </div>
 
@@ -603,42 +639,42 @@ python examples/clean_excel_workflow.py</code></pre>
           <article class="card reveal">
             <h3 class="card-title">Bug Reports &amp; Features</h3>
             <p class="card-text">
-              Use the repository issue templates to report bugs with reproducible input samples or propose new data validation features.
+              Report unexpected behavior, edge-case datasets, or feature requests using the repository's GitHub issue templates.
             </p>
             <div class="card-links">
-              <a class="btn btn-primary btn-sm" href=".github/ISSUE_TEMPLATE/bug_report.md" data-repo-link="issuesUrl">
-                Bug &amp; Issue Template
+              <a class="btn btn-primary btn-sm" href="https://github.com/Milan3M/opendata-toolkit/issues/new/choose" data-repo-link="newIssueUrl" target="_blank" rel="noopener noreferrer">
+                Open GitHub Issue
               </a>
             </div>
           </article>
 
           <article class="card reveal">
-            <h3 class="card-title">POWER (<code>ppc64le</code>) Reports</h3>
+            <h3 class="card-title">POWER (<code>ppc64le</code>) Test Reports</h3>
             <p class="card-text">
-              Testing on IBM POWER Linux? Share your <code>opendata-toolkit sysinfo</code> and <code>pytest</code> results with the compatibility template.
+              Submit <code>opendata-toolkit sysinfo</code> and <code>pytest</code> results from IBM POWER Linux environments via the compatibility template.
             </p>
             <div class="card-links">
-              <a class="btn btn-secondary btn-sm" href=".github/ISSUE_TEMPLATE/power_compatibility.md" data-repo-link="newIssueUrl">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Milan3M/opendata-toolkit/blob/main/.github/ISSUE_TEMPLATE/power_compatibility.md" target="_blank" rel="noopener noreferrer">
                 POWER Report Template
               </a>
             </div>
           </article>
 
           <article class="card reveal">
-            <h3 class="card-title">Contributor Guide &amp; Docs</h3>
+            <h3 class="card-title">Maintainer &amp; Repository</h3>
             <p class="card-text">
-              Review setup steps, pull request guidelines, and testing instructions before opening a contribution.
+              Follow active commits, review pull requests, or read the project documentation directly on GitHub.
             </p>
             <div class="card-links">
-              <a class="btn btn-secondary btn-sm" href="CONTRIBUTING.md" data-repo-link="contributingUrl">
-                CONTRIBUTING.md
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Milan3M/opendata-toolkit" data-repo-link="repoUrl" target="_blank" rel="noopener noreferrer">
+                github.com/Milan3M
               </a>
             </div>
           </article>
 
           <article class="card reveal" id="optional-email-card" hidden>
             <h3 class="card-title">Maintainer Email</h3>
-            <p class="card-text">Direct maintainer contact configured for this repository:</p>
+            <p class="card-text">Direct maintainer contact:</p>
             <div class="contact-email-box">
               <a class="text-link" href="#contact" data-contact-email></a>
               <button class="copy-btn" type="button" data-copy-email>Copy</button>
@@ -655,16 +691,16 @@ python examples/clean_excel_workflow.py</code></pre>
       <div class="footer-brand">
         <span class="brand-name">OpenData Toolkit</span>
         <p class="footer-note">
-          Open-source Python utilities for data extraction, cleaning, validation, and quality reporting. Released under the <a href="LICENSE">MIT License</a>.
+          Open-source Python utilities for data extraction, cleaning, validation, and quality reporting. Released under the <a href="https://github.com/Milan3M/opendata-toolkit/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>.
         </p>
       </div>
       <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="#features">Features</a>
+        <a href="#features">Capabilities</a>
         <a href="#documentation">Documentation</a>
-        <a href="#open-source">Open Source</a>
-        <a href="#about">About</a>
+        <a href="#open-source">Source &amp; License</a>
+        <a href="#about">Architecture</a>
         <a href="#contact">Contact</a>
-        <a href="README.md" data-repo-link="repoUrl">README</a>
+        <a href="https://github.com/Milan3M/opendata-toolkit" data-repo-link="repoUrl" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
   </footer>
