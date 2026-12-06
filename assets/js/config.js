@@ -1,11 +1,9 @@
 /**
  * OpenData Toolkit — Site Configuration (MIT Licensed)
  *
- * Leave `repoUrl` empty until you publish your GitHub repository.
- * Once published, set `repoUrl` (e.g., "https://github.com/your-user/opendata-toolkit")
- * and all GitHub Repository, Issues, and License links update automatically.
+ * Connected to the public GitHub repository.
  */
 window.OPENDATA_CONFIG = {
-  repoUrl: "",
+  repoUrl: "https://github.com/Milan3M/opendata-toolkit",
   contactEmail: ""
 };

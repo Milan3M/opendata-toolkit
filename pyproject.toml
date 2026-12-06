@@ -40,6 +40,11 @@ dev = [
     "pytest>=8.0.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/Milan3M/opendata-toolkit"
+Repository = "https://github.com/Milan3M/opendata-toolkit"
+Issues = "https://github.com/Milan3M/opendata-toolkit/issues"
+
 [project.scripts]
 opendata-toolkit = "opendata_toolkit.cli:main"
 

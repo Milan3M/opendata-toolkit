@@ -23,7 +23,7 @@ Thank you for your interest in contributing to **OpenData Toolkit**! We welcome 
 ### 1. Clone and Create a Virtual Environment
 
 ```bash
-git clone <your-fork-or-repo-url>
+git clone https://github.com/Milan3M/opendata-toolkit.git
 cd opendata-toolkit
 python -m venv .venv
 ```
