@@ -1,0 +1,8 @@
+  Record ID  ,  Full Name  ,Email Address,Website URL,Joined Date,Country
+101,  Alice   Smith ,alice.smith@example.com,https://alicesmith.dev,2025/01/15,US
+102,Bob Jones,BOB.JONES@EXAMPLE.COM,http://bobjones.org/projects,02-14-2025,CA
+103,Carol Lee,alice.smith@example.com,https://carol.io,2025-03-01,NA
+104,David Kim,not-an-email,ftp://invalid-scheme.example.com,2025-03-10,UK
+105,  Eva   Martinez ,eva@company.co.uk,not a valid url,Mar 20 2025,null
+106,,frank@domain.org,https://domain.org,2025-04-02,DE
+107,Grace Park,grace.park@sub.domain.org,https://localhost:8080/app,2025-04-15,JP
